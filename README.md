@@ -1,4 +1,14 @@
-# Unity game submissions
+# Unity Games — Lantern Garden & Neon Relay
+
+Two completed Unity/C# coursework projects demonstrating game mechanics, reusable components, readable source, Windows packaging and documented verification.
+
+| Game | Engineering focus | Recorded verification |
+| --- | --- | --- |
+| **Lantern Garden** | 3D exploration, prefabs, collectible triggers, camera and lighting | [24 editor and 36 executable checks](Lantern-Garden/Docs/VERIFICATION.md) |
+| **Neon Relay** | 2D fixed-step gameplay simulation, collision, input, checkpoints, UI and stage progression | [32 simulation and 33 executable checks](Docs/VERIFICATION.md) |
+
+Both are playable Windows x64 releases; the recorded results apply to their documented test configurations. Full source and submission guides are preserved below. The ZIP release assets, rather than GitHub's source archives, contain the compiled games.
+
 
 ## Lantern Garden — 3D exploration and collecting
 
